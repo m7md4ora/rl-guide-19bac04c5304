@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>دليل إنشاء كود التطبيق من حساب جوجل - معمل الرواد</title><link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Tajawal;font-weight:400;src:url(f/tajawal-arabic-400-normal.woff2);unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
+@font-face{font-family:Tajawal;font-weight:500;src:url(f/tajawal-arabic-500-normal.woff2);unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
+@font-face{font-family:Tajawal;font-weight:700;src:url(f/tajawal-arabic-700-normal.woff2);unicode-range:U+0600-06FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
+@font-face{font-family:Tajawal;font-weight:400;src:url(f/tajawal-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Tajawal;font-weight:500;src:url(f/tajawal-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Tajawal;font-weight:700;src:url(f/tajawal-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+*{box-sizing:border-box}body{margin:0;background:#F3F5FA;color:#172033;font-family:Tajawal,sans-serif;font-size:17px;line-height:1.85}
+header{background:#fff;border-bottom:1px solid #E5E9F0;position:relative;text-align:center;padding:22px 16px 18px}
+header:before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#C8101E 50%,#1E3A8A 50%)}
+header img{width:64px;height:auto}h1{color:#1E3A8A;font-size:25px;line-height:1.5;margin:8px 0 2px}header p{margin:0;color:#718096;font-size:15px}
+main{max-width:640px;margin:0 auto;padding:16px 14px 40px}
+.card{background:#fff;border:1px solid #E5E9F0;border-radius:14px;padding:16px 16px;margin:0 0 14px}
+h2{color:#1E3A8A;font-size:20px;margin:0 0 6px}
+.step{display:flex;gap:12px;align-items:flex-start}.n{flex:none;width:38px;height:38px;border-radius:50%;background:#1E3A8A;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px;margin-top:2px}
+.step h2{margin-top:4px}.step p{margin:4px 0}
+.chip{display:inline-block;background:#F3F5FA;border:1px solid #E5E9F0;border-radius:8px;padding:0 9px;font-weight:700;color:#1E3A8A;direction:ltr;unicode-bidi:isolate}
+.btn{display:block;text-align:center;background:#C8101E;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:12px 14px;margin:10px 0 4px}
+.btn.o{background:#fff;color:#1E3A8A;border:1.5px solid #1E3A8A}
+.note,.warn{border-radius:10px;padding:9px 13px;margin:10px 0 2px;font-size:15.5px;line-height:1.75}.note{background:#F3F5FA;border-right:4px solid #1E3A8A}.warn{background:#FDECEE;border-right:4px solid #C8101E}
+.look{background:#F3F5FA;border:1.5px dashed #1E3A8A;border-radius:12px;padding:10px 12px;margin:10px 0 2px;text-align:center}.look small{display:block;color:#718096;font-size:13px;line-height:1.5;margin-top:6px}
+.look .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.look .row span{background:#fff;border:1px solid #E5E9F0;border-radius:8px;padding:2px 12px;font-weight:700;color:#172033;direction:ltr}
+.look .on{background:#1E3A8A!important;color:#fff!important;border-color:#1E3A8A!important}
+.code{direction:ltr;font-family:Consolas,monospace;letter-spacing:1px;font-size:18px;color:#172033;background:#fff;border:1px solid #E5E9F0;border-radius:10px;padding:8px 12px;display:inline-block;margin-top:4px}
+ul{margin:6px 0 0;padding-right:20px}li{margin:3px 0}
+.send{border:2px solid #C8101E}.send h2{color:#C8101E}
+footer{text-align:center;color:#718096;font-size:13px;padding:6px 0 28px}
+</style></head><body>
+<header><img src="logo-heart.png" alt="معمل الرواد"><h1>إزاي تعمل كود التطبيق من حساب جوجل</h1><p>دليل خطوة بخطوة، يتعمل على الموبايل أو الكمبيوتر وياخد حوالي ٥ دقايق</p></header>
+<main>
+<div class="card"><h2>الفكرة</h2><p>التطبيق محتاج يبعت رابط التفعيل للموظفين الجداد على إيميلاتهم، وهيبعته من إيميلك إنت. علشان كده بتعمل <b>كود تطبيق</b> (اسمه عند جوجل <span class="chip">App password</span>)، وهو كود من ١٦ حرف بيدّي التطبيق صلاحية يبعت إيميلات من حسابك.</p>
+<div class="note">الكود <b>مش كلمة سر حسابك</b>، ومينفعش حد يدخل بيه على صفحة حساب جوجل أو يغيّر كلمة السر. بس هو بيدّي صلاحية على الإيميل، علشان كده بنبعته لمحمد بس. وتقدر تلغيه في أي وقت من نفس الصفحة.</div>
+<div class="warn">لازم يكون حساب جوجل شخصي. لو الإيميل بتاع شغل أو مدرسة (بيتحكم فيه مسؤول)، خيار App passwords ممكن ما يظهرش. وقتها قولّي وهنشوف إيميل تاني.</div></div>
+
+<div class="card step"><div class="n">١</div><div><h2>افتح حساب جوجل</h2><p>سجّل الدخول بإيميلك على جوجل، وبعدين افتح صفحة الأمان:</p>
+<a class="btn o" href="https://myaccount.google.com/security" target="_blank" rel="noopener">فتح صفحة <bdi>Security</bdi> في حساب جوجل</a>
+<div class="look"><div class="row"><span>Security</span></div><small>اللي هتدور عليه في القايمة. الأسماء بتظهر عندك زي ما كاتبينها هنا بالإنجليزي. ده رسم توضيحي بالكلمات، مش لقطة شاشة.</small></div></div></div>
+
+<div class="card step"><div class="n">٢</div><div><h2>تأكد إن التحقق بخطوتين شغال</h2><p>انزل لحد قسم <span class="chip">How you sign in to Google</span> وافتح <span class="chip">2-Step Verification</span>.</p>
+<ul><li>لو مكتوب جنبه <b>On</b>، كمّل على الخطوة ٣.</li><li>لو <b>Off</b>، اضغط عليه وكمّل خطوات جوجل (بتطلب رقم موبايلك وكود يوصلك). لما يتفعّل ارجع للخطوة ٣.</li></ul>
+<a class="btn o" href="https://myaccount.google.com/signinoptions/two-step-verification" target="_blank" rel="noopener">فتح <bdi>2-Step Verification</bdi> مباشرة</a>
+<div class="look"><div class="row"><span>2-Step Verification</span><span class="on">On</span></div><small>المطلوب إنها تبقى On. رسم توضيحي بالكلمات، مش لقطة شاشة.</small></div></div></div>
+
+<div class="card step"><div class="n">٣</div><div><h2>افتح صفحة App passwords</h2><p>أسهل طريقة تضغط على الزرار ده:</p>
+<a class="btn" href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener">فتح <bdi>App passwords</bdi></a>
+<p>أو اكتب <span class="chip">app password</span> في خانة البحث فوق في حساب جوجل (<span class="chip">Search Google Account</span>) واختار <span class="chip">App passwords</span> من النتايج. جوجل ممكن تطلب منك تكتب كلمة سرك تاني، عادي.</p>
+<div class="warn">لو الصفحة مش ظاهرة أو بتقولك مش متاحة، السبب غالبًا واحد من دول: التحقق بخطوتين متفعّل بمفاتيح الأمان (Security keys) بس، أو الحساب تبع شغل/مدرسة، أو عليه <span class="chip">Advanced Protection</span>. قولّي وهنحل الموضوع.</div></div></div>
+
+<div class="card step"><div class="n">٤</div><div><h2>اكتب اسم واعمل الكود</h2><p>في خانة <span class="chip">App name</span> اكتب اسم تعرفه، مثلًا <b>معمل الرواد</b>، واضغط <span class="chip">Create</span>.</p>
+<div class="look"><div class="row"><span>App name</span><span>معمل الرواد</span><span class="on">Create</span></div><small>رسم توضيحي بالكلمات، مش لقطة شاشة. شكل الصفحة عندك ممكن يختلف شوية.</small></div></div></div>
+
+<div class="card step"><div class="n">٥</div><div><h2>انسخ الكود</h2><p>هتظهر نافذة فيها كود من ١٦ حرف مقسّم ٤ مجموعات، شكله كده (ده مثال مش كود حقيقي):</p>
+<div class="code">abcd efgh ijkl mnop</div>
+<p>انسخه بالضغط المطوّل ثم <b>Copy</b> (على الكمبيوتر: <span class="chip">Ctrl + C</span>).</p>
+<div class="warn"><b>الكود بيظهر مرة واحدة بس.</b> لو قفلت النافذة قبل ما تنسخه، اعمل كود جديد من الخطوة ٤ (ومتقلقش، القديم ممكن تحذفه).</div></div></div>
+
+<div class="card step send"><div class="n" style="background:#C8101E">٦</div><div><h2>ابعته لمحمد على واتساب بس</h2><ul><li>ابعت الكود <b>على واتساب فقط</b>، في المحادثة الخاصة مع محمد.</li><li><b>مفيش</b> إيميل، ومفيش رسالة عادية، ومفيش صورة شاشة في أي مكان تاني.</li><li>ابعت الكود بس. <b>ماتبعتش كلمة سر حسابك على جوجل.</b></li></ul>
+<p>بعد ما محمد يأكد إنه استلمه تقدر تمسح الرسالة من عندك.</p></div></div>
+
+<div class="card"><h2>لو حبيت تلغيه بعدين</h2><p>افتح <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener" style="color:#1E3A8A;font-weight:700">App passwords</a>، دوّر على اسم <b>معمل الرواد</b>، واضغط جنبه <span class="chip">Remove</span> (أيقونة سلة المحذوفات). الإرسال بيقف فورًا. وكمان لو غيّرت كلمة سر جوجل، جوجل بتلغي كل الأكواد، وساعتها تعمل كود جديد.</p>
+<div class="note">المرجع الرسمي من جوجل: <a href="https://support.google.com/accounts/answer/185833" target="_blank" rel="noopener" style="color:#1E3A8A;font-weight:700">Sign in with app passwords</a></div></div>
+</main><footer>معمل الرواد</footer></body></html>
